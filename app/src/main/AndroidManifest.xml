@@ -12,13 +12,13 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ColorMemoryChess">
 
-        <!-- AdMob Sample Application ID (Test ID) -->
+        <!-- AdMob Application ID -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" />
+            android:value="ca-app-pub-3748900654716015~3347511713" />
 
         <activity
-            android:name="com.bparvej.memorychess.ui.GameActivity"
+            android:name="com.bparvej.memorychess.ui.SplashActivity"
             android:exported="true"
             android:screenOrientation="portrait"
             android:theme="@style/Theme.ColorMemoryChess">
@@ -27,6 +27,12 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name="com.bparvej.memorychess.ui.GameActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.ColorMemoryChess" />
 
     </application>
 

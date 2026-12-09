@@ -373,7 +373,7 @@ public class BoardView extends View {
             canvas.drawRoundRect(diceRect, cornerRadius, cornerRadius, goldOutline);
 
             diceTextPaint.setColor(Color.WHITE);
-            canvas.drawText("ROLL", centerX, centerY + 10f, diceTextPaint);
+            canvas.drawText("DICE", centerX, centerY + 10f, diceTextPaint);
 
             canvas.restore();
         }
@@ -503,6 +503,25 @@ public class BoardView extends View {
             }
         });
         animator.start();
+    }
+
+    public void getPegCenterScreenCoordinates(Peg peg, float[] outCoordinates) {
+        if (peg == null || outCoordinates == null || outCoordinates.length < 2) return;
+
+        float r = boardRadius * peg.getRingRadiusRatio();
+        double rad = Math.toRadians(peg.getAngleDegrees());
+        float px = centerX + (float) (r * Math.cos(rad));
+        float py = centerY + (float) (r * Math.sin(rad));
+
+        int[] viewLocation = new int[2];
+        getLocationOnScreen(viewLocation);
+
+        outCoordinates[0] = viewLocation[0] + px;
+        outCoordinates[1] = viewLocation[1] + py;
+    }
+
+    public float getPegRadius() {
+        return pegRadius;
     }
 
     @Override

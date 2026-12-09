@@ -2,7 +2,7 @@
     name="release"
     package="com.bparvej.memorychess"
     minSdkVersion="24"
-    targetSdkVersion="34"
+    targetSdkVersion="36"
     mergedManifest="build\intermediates\merged_manifest\release\processReleaseMainManifest\AndroidManifest.xml"
     manifestMergeReport="build\outputs\logs\manifest-merger-release-report.txt"
     proguardFiles="build\intermediates\default_proguard_files\global\proguard-android-optimize.txt-8.3.2;proguard-rules.pro"
@@ -26,6 +26,6 @@
       applicationId="com.bparvej.memorychess"
       generatedSourceFolders="build\generated\ap_generated_sources\release\out"
       generatedResourceFolders="build\generated\res\resValues\release"
-      desugaredMethodsFiles="C:\Users\parvej\.gradle\caches\transforms-4\ff209c7c3483c37af1a94171a64cd5f9\transformed\D8BackportedDesugaredMethods.txt">
+      desugaredMethodsFiles="C:\Users\parvej\.gradle\caches\transforms-3\879a152a3096551cffc20ca391ab3811\transformed\D8BackportedDesugaredMethods.txt">
   </artifact>
 </variant>

@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Circular Background (Orange) -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M50,50m-48,0a48,48 0 1,0 96,0a48,48 0 1,0 -96,0" />
+
+    <!-- Fox Ears (Outer Orange) -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M24,24 L40,42 L22,44 Z" />
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M76,24 L78,44 L60,42 Z" />
+
+    <!-- Fox Ears (Inner White) -->
+    <path
+        android:fillColor="#FFF"
+        android:pathData="M27,28 L37,40 L25,41 Z" />
+    <path
+        android:fillColor="#FFF"
+        android:pathData="M73,28 L75,41 L63,40 Z" />
+
+    <!-- Fox Main Head (Orange) -->
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M50,56m-26,0a26,26 0 1,0 52,0a26,26 0 1,0 -52,0" />
+
+    <!-- Fox Cheeks (White Muzzle) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,56 Q50,82 74,56 Q50,68 26,56 Z" />
+
+    <!-- Nose -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M50,64m-4,0a4,3 0 1,0 8,0a4,3 0 1,0 -8,0" />
+
+    <!-- Eyes -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M38,50m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M62,50m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+
+    <!-- Eye Shine -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,48m-1.5,0a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61,48m-1.5,0a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0" />
+
+</vector>

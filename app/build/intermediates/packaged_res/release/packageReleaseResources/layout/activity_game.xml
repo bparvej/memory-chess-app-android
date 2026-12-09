@@ -2,145 +2,294 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_game"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/wood_dark"
+    android:background="#281C19"
     tools:context=".ui.GameActivity">
 
-    <!-- Top HUD Card Header -->
-    <com.google.android.material.card.MaterialCardView
-        android:id="@+id/card_hud"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_margin="12dp"
-        app:cardBackgroundColor="@color/wood_medium"
-        app:cardCornerRadius="16dp"
-        app:cardElevation="6dp"
-        app:strokeColor="@color/wood_accent"
-        app:strokeWidth="1dp"
+    <!-- Top Header Bar (Back Arrow, Title, Sound Toggle) -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
-        <androidx.constraintlayout.widget.ConstraintLayout
-            android:layout_width="match_parent"
+        <!-- Back Arrow Button -->
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Back"
+            android:padding="8dp"
+            android:src="@drawable/ic_arrow_back"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tv_game_title"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:padding="12dp">
+            android:fontFamily="sans-serif-medium"
+            android:text="Memory Chess"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
-            <!-- Title / Turn Status -->
-            <TextView
-                android:id="@+id/tv_turn_status"
+        <!-- Sound Toggle Button -->
+        <ImageView
+            android:id="@+id/btn_sound_toggle"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Sound Toggle"
+            android:padding="8dp"
+            android:src="@drawable/ic_volume_up"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Compact Status / Action Bar -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bar_status_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/header_bar">
+
+        <!-- Turn / Solo Status Banner -->
+        <TextView
+            android:id="@+id/tv_turn_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Player 1's Turn"
+            android:textColor="#FFD700"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Timer / Solo Score text -->
+        <TextView
+            android:id="@+id/tv_timer_score"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/tv_turn_status"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Action Buttons Layout (Undo, Help) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_undo"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/turn_p1"
-                android:textColor="@color/white"
-                android:textSize="18sp"
-                android:textStyle="bold"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
+                android:layout_height="36dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:text="Undo (Ad)"
+                android:textColor="#FFD700"
+                android:textSize="12sp" />
 
-            <!-- How to Play Button -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_how_to_play"
                 style="@style/Widget.MaterialComponents.Button.TextButton"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/how_to_play"
-                android:textColor="#FFD700"
-                android:textSize="11sp"
-                app:icon="@android:drawable/ic_menu_help"
-                app:iconTint="#FFD700"
-                app:layout_constraintEnd_toStartOf="@id/btn_quit"
-                app:layout_constraintTop_toTopOf="parent" />
+                android:layout_height="36dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:text="Help"
+                android:textColor="#D7CCC8"
+                android:textSize="12sp" />
 
-            <!-- Quit Button -->
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btn_quit"
-                style="@style/Widget.MaterialComponents.Button.TextButton"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Quit"
-                android:textColor="#FF6B6B"
-                android:textSize="11sp"
-                app:icon="@android:drawable/ic_menu_close_clear_cancel"
-                app:iconTint="#FF6B6B"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
+        </LinearLayout>
 
-            <!-- Timer or Score Display -->
-            <TextView
-                android:id="@+id/tv_timer_score"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="6dp"
-                android:text="@string/time_left"
-                android:textColor="#FFD700"
-                android:textSize="15sp"
-                android:textStyle="bold"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/tv_turn_status" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
-            <!-- Secondary Player Score / High Score -->
-            <TextView
-                android:id="@+id/tv_secondary_score"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="6dp"
-                android:text="@string/p2_score"
-                android:textColor="@color/white"
-                android:textSize="15sp"
-                android:textStyle="bold"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/btn_quit" />
-
-            <!-- Equal Alignment Horizontal Chain for ROLL DICE and UNDO (AD) buttons -->
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btn_roll_dice"
-                android:layout_width="0dp"
-                android:layout_height="48dp"
-                android:layout_marginTop="12dp"
-                android:layout_marginEnd="6dp"
-                android:text="@string/roll_dice"
-                android:textColor="@color/black"
-                app:backgroundTint="#FFD700"
-                app:cornerRadius="12dp"
-                app:layout_constraintHorizontal_chainStyle="spread"
-                app:layout_constraintHorizontal_weight="1"
-                app:layout_constraintEnd_toStartOf="@id/btn_undo"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/tv_timer_score" />
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btn_undo"
-                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-                android:layout_width="0dp"
-                android:layout_height="48dp"
-                android:layout_marginTop="12dp"
-                android:layout_marginStart="6dp"
-                android:text="@string/undo_move"
-                android:textColor="@color/white"
-                app:strokeColor="#FFD700"
-                app:cornerRadius="12dp"
-                app:layout_constraintHorizontal_weight="1"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toEndOf="@id/btn_roll_dice"
-                app:layout_constraintTop_toBottomOf="@id/tv_secondary_score" />
-
-        </androidx.constraintlayout.widget.ConstraintLayout>
-
-    </com.google.android.material.card.MaterialCardView>
-
-    <!-- Center Dynamic Wooden Board View (1:1 Aspect Ratio) -->
+    <!-- Center Board View (1:1 Aspect Ratio) -->
     <com.bparvej.memorychess.ui.BoardView
         android:id="@+id/board_view"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        android:layout_margin="16dp"
-        app:layout_constraintDimensionRatio="1:1"
         app:layout_constraintBottom_toTopOf="@id/banner_container"
+        app:layout_constraintDimensionRatio="1:1"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/card_hud" />
+        app:layout_constraintTop_toBottomOf="@id/bar_status_info"
+        app:layout_constraintWidth_percent="0.72" />
+
+    <!-- Player 1 Container (Adjacent Top-Left of Board) -->
+    <FrameLayout
+        android:id="@+id/container_player1"
+        android:layout_width="66dp"
+        android:layout_height="66dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="4dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintStart_toStartOf="@id/board_view"
+        app:layout_constraintTop_toTopOf="@id/board_view">
+
+        <!-- Active Turn Blinking Glow Ring -->
+        <View
+            android:id="@+id/ring_active_p1"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_status_ring"
+            android:visibility="visible" />
+
+        <!-- Panda Avatar -->
+        <ImageView
+            android:id="@+id/avatar_p1"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:layout_gravity="center"
+            android:contentDescription="Player 1 Avatar"
+            android:src="@drawable/ic_avatar_panda" />
+
+        <!-- Score Badge -->
+        <TextView
+            android:id="@+id/tv_score_p1"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="4dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/bg_score_badge"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="0"
+            android:textColor="#000000"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+    <!-- Player 2 / AI Bot Container (Adjacent Top-Right of Board) -->
+    <FrameLayout
+        android:id="@+id/container_player2"
+        android:layout_width="66dp"
+        android:layout_height="66dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="4dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintEnd_toEndOf="@id/board_view"
+        app:layout_constraintTop_toTopOf="@id/board_view">
+
+        <!-- Active Turn Blinking Glow Ring -->
+        <View
+            android:id="@+id/ring_active_p2"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_status_ring"
+            android:visibility="gone" />
+
+        <!-- Fox Avatar -->
+        <ImageView
+            android:id="@+id/avatar_p2"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:layout_gravity="center"
+            android:contentDescription="Player 2 Avatar"
+            android:src="@drawable/ic_avatar_fox" />
+
+        <!-- Score Badge -->
+        <TextView
+            android:id="@+id/tv_score_p2"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="4dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/bg_score_badge"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="0"
+            android:textColor="#000000"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+    <!-- Player 3 Container (Adjacent Below Board) -->
+    <FrameLayout
+        android:id="@+id/container_player3"
+        android:layout_width="66dp"
+        android:layout_height="66dp"
+        android:layout_marginTop="8dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintEnd_toEndOf="@id/board_view"
+        app:layout_constraintStart_toStartOf="@id/board_view"
+        app:layout_constraintTop_toBottomOf="@id/board_view">
+
+        <!-- Active Turn Blinking Glow Ring -->
+        <View
+            android:id="@+id/ring_active_p3"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_status_ring"
+            android:visibility="gone" />
+
+        <!-- Cat Avatar -->
+        <ImageView
+            android:id="@+id/avatar_p3"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:layout_gravity="center"
+            android:contentDescription="Player 3 Avatar"
+            android:src="@drawable/ic_avatar_cat" />
+
+        <!-- Score Badge -->
+        <TextView
+            android:id="@+id/tv_score_p3"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="4dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/bg_score_badge"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="0"
+            android:textColor="#000000"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+    </FrameLayout>
 
     <!-- Bottom Reserved AdMob Banner Container -->
     <FrameLayout

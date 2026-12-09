@@ -4,7 +4,7 @@
             "outputFile": "com.bparvej.memorychess.app-mergeDebugResources-39:/values-watch-v21/values-watch-v21.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\parvej\\.gradle\\caches\\transforms-4\\466208d7fc3cdba94bdbe319ae53b456\\transformed\\appcompat-1.6.1\\res\\values-watch-v21\\values-watch-v21.xml",
+                    "source": "C:\\Users\\parvej\\.gradle\\caches\\transforms-3\\70150c7ef4356323ad2a9fcf21b9beb1\\transformed\\appcompat-1.6.1\\res\\values-watch-v21\\values-watch-v21.xml",
                     "from": {
                         "startLines": "2,6,10",
                         "startColumns": "4,4,4",

@@ -4,7 +4,7 @@
             "outputFile": "com.bparvej.memorychess.app-mergeReleaseResources-39:/values-v16/values-v16.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\parvej\\.gradle\\caches\\transforms-4\\466208d7fc3cdba94bdbe319ae53b456\\transformed\\appcompat-1.6.1\\res\\values-v16\\values-v16.xml",
+                    "source": "C:\\Users\\parvej\\.gradle\\caches\\transforms-3\\70150c7ef4356323ad2a9fcf21b9beb1\\transformed\\appcompat-1.6.1\\res\\values-v16\\values-v16.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
@@ -23,7 +23,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\parvej\\.gradle\\caches\\transforms-4\\2f0b762fe58fd0b1ffb0c562d7ec27b7\\transformed\\core-1.9.0\\res\\values-v16\\values-v16.xml",
+                    "source": "C:\\Users\\parvej\\.gradle\\caches\\transforms-3\\9e28fb9ab2f9a13dc0e39dfea29dd83f\\transformed\\core-1.9.0\\res\\values-v16\\values-v16.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

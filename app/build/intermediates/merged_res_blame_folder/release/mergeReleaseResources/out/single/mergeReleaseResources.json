@@ -1,54 +1,102 @@
 [
     {
-        "merged": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-release-41:\\drawable_ic_launcher_background.xml.flat",
-        "source": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-main-42:\\drawable\\ic_launcher_background.xml"
+        "merged": "com.bparvej.memorychess.app-release-41:/layout_dialog_how_to_play.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/layout/dialog_how_to_play.xml"
     },
     {
-        "merged": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-release-41:\\layout_activity_game.xml.flat",
-        "source": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-main-42:\\layout\\activity_game.xml"
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_arrow_back.xml"
     },
     {
-        "merged": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-release-41:\\layout_dialog_game_over.xml.flat",
-        "source": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-main-42:\\layout\\dialog_game_over.xml"
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_avatar_panda.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_avatar_panda.xml"
     },
     {
-        "merged": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-release-41:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-main-42:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+        "merged": "com.bparvej.memorychess.app-release-41:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/mipmap-anydpi-v26/ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-release-41:\\layout_dialog_how_to_play.xml.flat",
-        "source": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-main-42:\\layout\\dialog_how_to_play.xml"
+        "merged": "com.bparvej.memorychess.app-release-41:/layout_dialog_game_over.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/layout/dialog_game_over.xml"
     },
     {
-        "merged": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-release-41:\\drawable_ic_launcher_foreground.xml.flat",
-        "source": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-main-42:\\drawable\\ic_launcher_foreground.xml"
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_volume_off.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_volume_off.xml"
     },
     {
-        "merged": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-release-41:\\layout_dialog_game_mode.xml.flat",
-        "source": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-main-42:\\layout\\dialog_game_mode.xml"
+        "merged": "com.bparvej.memorychess.app-release-41:/xml_data_extraction_rules.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/xml/data_extraction_rules.xml"
     },
     {
-        "merged": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-release-41:\\xml_data_extraction_rules.xml.flat",
-        "source": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-main-42:\\xml\\data_extraction_rules.xml"
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_volume_up.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_volume_up.xml"
     },
     {
-        "merged": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-release-41:\\layout_dialog_quit.xml.flat",
-        "source": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-main-42:\\layout\\dialog_quit.xml"
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_defeat_skull.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_defeat_skull.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/layout_dialog_quit.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/layout/dialog_quit.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_avatar_cat.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_avatar_cat.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_play_arrow.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_play_arrow.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_defeat_shield.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_defeat_shield.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_bg_score_badge.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/bg_score_badge.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_avatar_fox.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_avatar_fox.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/layout_item_player_score_row.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/layout/item_player_score_row.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/layout_dialog_game_mode.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/layout/dialog_game_mode.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/layout_activity_game.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/layout/activity_game.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_bg_status_ring.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/bg_status_ring.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.bparvej.memorychess.app-release-41:/layout_activity_splash.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/layout/activity_splash.xml"
     },
     {
         "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_victory_trophy.xml.flat",
         "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_victory_trophy.xml"
     },
     {
-        "merged": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-release-41:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-main-42:\\mipmap-anydpi-v26\\ic_launcher.xml"
-    },
-    {
-        "merged": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-release-41:\\xml_backup_rules.xml.flat",
-        "source": "C:\\Users\\parvej\\.gradle\\daemon\\8.7\\com.bparvej.memorychess.app-main-42:\\xml\\backup_rules.xml"
-    },
-    {
-        "merged": "com.bparvej.memorychess.app-release-41:/drawable_ic_defeat_shield.xml.flat",
-        "source": "com.bparvej.memorychess.app-main-42:/drawable/ic_defeat_shield.xml"
+        "merged": "com.bparvej.memorychess.app-release-41:/xml_backup_rules.xml.flat",
+        "source": "com.bparvej.memorychess.app-main-42:/xml/backup_rules.xml"
     }
 ]
