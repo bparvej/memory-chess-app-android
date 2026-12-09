@@ -25,9 +25,10 @@ public class AdManager {
 
     private static final String TAG = "AdManager";
 
-    public static final String BANNER_TEST_ID = "ca-app-pub-3940256099942544/6300978111";
-    public static final String INTERSTITIAL_TEST_ID = "ca-app-pub-3940256099942544/1033173712";
-    public static final String REWARDED_TEST_ID = "ca-app-pub-3940256099942544/5224354917";
+    // Production AdMob Ad Unit IDs
+    public static final String BANNER_AD_ID = "ca-app-pub-3748900654716015/4671903320";
+    public static final String INTERSTITIAL_AD_ID = "ca-app-pub-3748900654716015/4604901821";
+    public static final String REWARDED_AD_ID = "ca-app-pub-3748900654716015/6989898721";
 
     private static AdManager instance;
 
@@ -48,7 +49,7 @@ public class AdManager {
 
     public void initialize(Context context) {
         MobileAds.initialize(context, initializationStatus -> {
-            Log.d(TAG, "AdMob MobileAds initialized.");
+            Log.d(TAG, "AdMob MobileAds initialized with Production IDs.");
             loadInterstitial(context);
             loadRewarded(context);
         });
@@ -58,7 +59,7 @@ public class AdManager {
         if (activity == null || container == null) return;
 
         AdView adView = new AdView(activity);
-        adView.setAdUnitId(BANNER_TEST_ID);
+        adView.setAdUnitId(BANNER_AD_ID);
         container.removeAllViews();
         container.addView(adView);
 
@@ -91,7 +92,7 @@ public class AdManager {
         isInterstitialLoading = true;
         AdRequest adRequest = new AdRequest.Builder().build();
 
-        InterstitialAd.load(context, INTERSTITIAL_TEST_ID, adRequest,
+        InterstitialAd.load(context, INTERSTITIAL_AD_ID, adRequest,
                 new InterstitialAdLoadCallback() {
                     @Override
                     public void onAdLoaded(@NonNull InterstitialAd ad) {
@@ -139,7 +140,7 @@ public class AdManager {
         isRewardedLoading = true;
         AdRequest adRequest = new AdRequest.Builder().build();
 
-        RewardedAd.load(context, REWARDED_TEST_ID, adRequest,
+        RewardedAd.load(context, REWARDED_AD_ID, adRequest,
                 new RewardedAdLoadCallback() {
                     @Override
                     public void onAdLoaded(@NonNull RewardedAd ad) {

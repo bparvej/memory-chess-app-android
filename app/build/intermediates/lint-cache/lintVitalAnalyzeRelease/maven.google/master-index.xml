@@ -16,6 +16,8 @@
   <androidx.appcompat/>
   <androidx.appfunctions/>
   <androidx.appsearch/>
+  <androidx.appstate.statestore/>
+  <androidx.appstate.transform/>
   <androidx.arch.core/>
   <androidx.asynclayoutinflater/>
   <androidx.autofill/>
@@ -54,6 +56,7 @@
   <androidx.core.locationbutton/>
   <androidx.core.uwb/>
   <androidx.credentials/>
+  <androidx.credentials.agesignals/>
   <androidx.credentials.providerevents/>
   <androidx.credentials.registry/>
   <androidx.cursoradapter/>
@@ -158,6 +161,7 @@
   <androidx.wear.tiles/>
   <androidx.wear.watchface/>
   <androidx.wear.watchfacepush/>
+  <androidx.web/>
   <androidx.webgpu/>
   <androidx.webkit/>
   <androidx.window/>

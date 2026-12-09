@@ -1,95 +1,110 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/dialog_root_card"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="@color/wood_dark">
+    app:cardBackgroundColor="#281C19"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="12dp"
+    app:strokeColor="#FFD700"
+    app:strokeWidth="2dp">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
         android:orientation="vertical"
-        android:padding="24dp"
-        android:gravity="center_horizontal">
+        android:padding="20dp">
 
-        <!-- Glowing Result Icon Frame -->
+        <!-- Trophy / Result Icon with Glow Frame -->
         <FrameLayout
+            android:id="@+id/layout_trophy_container"
             android:layout_width="72dp"
             android:layout_height="72dp"
-            android:layout_marginBottom="16dp"
-            android:background="@drawable/ic_launcher_background">
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_score_badge"
+            android:padding="12dp">
 
             <ImageView
                 android:id="@+id/iv_result_icon"
-                android:layout_width="48dp"
-                android:layout_height="48dp"
-                android:layout_gravity="center"
-                android:src="@drawable/ic_victory_trophy"
-                android:contentDescription="@string/app_name" />
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Result Icon"
+                android:src="@drawable/ic_victory_trophy" />
         </FrameLayout>
 
-        <!-- Result Header Title (VICTORY / GAME OVER) -->
+        <!-- Result Title -->
         <TextView
             android:id="@+id/tv_dialog_title"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/game_over"
-            android:textColor="#FFD700"
-            android:textSize="26sp"
-            android:textStyle="bold"
             android:gravity="center"
-            android:layout_marginBottom="16dp" />
+            android:text="Panda Wins!"
+            android:textColor="#FFD700"
+            android:textSize="24sp"
+            android:textStyle="bold" />
 
-        <!-- Stats Breakdown Inner Card -->
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/tv_dialog_subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:text="Final Match Scorecard"
+            android:textColor="#D7CCC8"
+            android:textSize="14sp" />
+
+        <!-- Scores List Container Card -->
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="24dp"
-            app:cardBackgroundColor="@color/wood_medium"
+            android:layout_marginBottom="20dp"
+            app:cardBackgroundColor="#3B2621"
             app:cardCornerRadius="16dp"
-            app:strokeColor="@color/wood_accent"
+            app:strokeColor="#5D4037"
             app:strokeWidth="1dp">
 
-            <TextView
-                android:id="@+id/tv_dialog_message"
+            <LinearLayout
+                android:id="@+id/layout_scores_list"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:padding="16dp"
-                android:text="Winner &amp; Score Details"
-                android:textColor="#FFFFFF"
-                android:textSize="16sp"
-                android:textStyle="bold"
-                android:gravity="center"
-                android:lineSpacingExtra="6dp" />
+                android:divider="?android:attr/dividerHorizontal"
+                android:orientation="vertical"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                android:showDividers="middle" />
 
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- Play Again Action Button -->
+        <!-- Play Again Button -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_play_again"
             android:layout_width="match_parent"
             android:layout_height="52dp"
-            android:layout_marginBottom="12dp"
-            android:text="@string/play_again"
-            android:textColor="@color/black"
+            android:layout_marginBottom="10dp"
+            android:text="Play Again"
+            android:textColor="#000000"
             android:textSize="16sp"
             android:textStyle="bold"
             app:backgroundTint="#FFD700"
-            app:cornerRadius="14dp" />
+            app:cornerRadius="26dp" />
 
-        <!-- Change Mode Action Button -->
+        <!-- Change Mode Button -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_change_mode"
             style="@style/Widget.MaterialComponents.Button.OutlinedButton"
             android:layout_width="match_parent"
             android:layout_height="52dp"
-            android:text="@string/change_mode"
-            android:textColor="@color/white"
+            android:text="Change Mode"
+            android:textColor="#FFFFFF"
             android:textSize="15sp"
+            app:cornerRadius="26dp"
             app:strokeColor="#FFD700"
-            app:strokeWidth="1.5dp"
-            app:cornerRadius="14dp" />
+            app:strokeWidth="1.5dp" />
 
     </LinearLayout>
 
-</ScrollView>
+</com.google.android.material.card.MaterialCardView>

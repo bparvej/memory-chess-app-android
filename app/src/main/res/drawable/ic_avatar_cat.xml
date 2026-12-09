@@ -1,0 +1,69 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Circular Background (Pink) -->
+    <path
+        android:fillColor="#EC407A"
+        android:pathData="M50,50m-48,0a48,48 0 1,0 96,0a48,48 0 1,0 -96,0" />
+
+    <!-- Cat Ears (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,26 L42,42 L22,44 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,26 L78,44 L58,42 Z" />
+
+    <!-- Inner Ears (Pink) -->
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M27,30 L38,40 L25,41 Z" />
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M73,30 L75,41 L62,40 Z" />
+
+    <!-- Cat Main Head (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,56m-26,0a26,26 0 1,0 52,0a26,26 0 1,0 -52,0" />
+
+    <!-- Eyes (Black) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M38,52m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M62,52m-4,0a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+
+    <!-- Eye Shine -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,50m-1.5,0a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61,50m-1.5,0a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0" />
+
+    <!-- Nose (Pink) -->
+    <path
+        android:fillColor="#EC407A"
+        android:pathData="M50,60m-3,0a3,2 0 1,0 6,0a3,2 0 1,0 -6,0" />
+
+    <!-- Whiskers -->
+    <path
+        android:strokeColor="#B0BEC5"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M18,54 L30,57 M16,62 L30,62 M70,57 L82,54 M70,62 L84,62" />
+
+    <!-- Pink Cheeks -->
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M31,62m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M69,62m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+
+</vector>
